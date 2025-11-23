@@ -1,0 +1,165 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Instagram</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="icon">🏠</div>
+        <div class="icon">🔍</div>
+        <div class="icon">🎥</div>
+        <div class="icon">💬</div>
+        <div class="icon">❤️</div>
+        <div class="icon">➕</div>
+        <div class="icon">👤</div>
+    </aside>
+
+    <main class="profile">
+
+        <section class="header">
+            <img src="logo.jpeg" class="avatar">
+
+            <div class="info">
+                <div class="top">
+                    <h2>circulito_vicioso</h2>
+                    <button>Edit profile</button>
+                    <button>View file</button>
+                    <div class="gear">⚙️</div>
+                </div>
+
+                <div class="stats">
+                    <p><b>6</b>publications</p>
+                    <p><b>608</b> followers</p>
+                    <p><b>315</b> followed</p>
+                </div>
+
+                <p class="bio">
+                    🍩 Temptation in miniature <br>
+                    🤤 Irresistible flavors every day <br>
+                    📲 Order via DM
+                </p>
+            </div>
+        </section>
+
+        <section class="highlights">
+
+            <div class="highlight">
+                <div class="circle sabor"></div>
+                <span>Menu</span>
+            </div>
+
+            <div class="highlight">
+                <div class="circle ofertas"></div>
+                <span>Delivery</span>
+            </div>
+
+            <div class="highlight">
+                <div class="circle combos"></div>
+                <span>Customers</span>
+            </div>
+
+            <div class="highlight">
+                <div class="circle add">+</div>
+                <span>New</span>
+            </div>
+
+        </section>
+
+        <div class="tabs">
+            <span class="active">▦</span>
+            <span>🔖</span>
+            <span>📸</span>
+        </div>
+
+        <section class="posts">
+            <img src="foto1.jpeg" class="post" data-id="1">
+            <img src="foto2.jpeg" class="post" data-id="2">
+            <img src="foto3.jpeg" class="post" data-id="3">
+            <img src="foto4.jpeg" class="post" data-id="4">
+            <img src="foto5.jpeg" class="post" data-id="5">
+            <img src="foto6.jpeg" class="post" data-id="6">
+        </section>
+
+    </main>
+
+    <div id="modal" class="modal">
+        <span id="closeModal" class="close">&times;</span>
+
+        <div class="modal-content">
+
+            <div class="modal-image">
+                <img id="modalImage" src="" alt="Publicación ampliada">
+            </div>
+
+            <div class="modal-info">
+
+                <div class="modal-header">
+                    <img src="logo.jpeg" class="perfil-img">
+                    <span class="username">circulito_vicioso</span>
+                    <div class="dots">•••</div>
+                </div>
+
+                <p id="modalCaption" class="caption"></p>
+                <p class="timestamp">May 25</p>
+
+                <div id="comments-section" class="comments-scroll-area">
+                    <div class="comment">
+                        <img src="cliente1.jpeg" class="comment-avatar">
+                        <div class="comment-text-actions">
+                            <p>
+                                <strong>is_jose_jr</strong>
+                                Delicious as always! 🍩💯
+                            </p>
+                            <div class="comment-actions">
+                                <span>1 week</span> <span class="like-btn">like</span> <span>reply</span>
+                            </div>
+                        </div>
+                        <span class="comment-heart">❤️</span>
+                    </div>
+                    <div class="comment">
+                        <img src="cliente2.jpeg" class="comment-avatar">
+                        <div class="comment-text-actions">
+                            <p><strong>esmee_gzm</strong> My favorite vice 😍. Keep it up!!</p>
+                            <div class="comment-actions">
+                                <span>2 week</span> <span class="like-btn">like</span> <span>reply</span>
+                            </div>
+                        </div>
+                        <span class="comment-heart">❤️</span>
+                    </div>
+                    <div class="comment">
+                        <img src="cliente3.jpeg" class="comment-avatar">
+                        <div class="comment-text-actions">
+                            <p><strong>Idy_.h</strong> The delivery was super fast and everything was perfect 👌</p>
+                            <div class="comment-actions">
+                                <span>2 week</span> <span class="like-btn">like</span> <span>reply</span>
+                            </div>
+                        </div>
+                        <span class="comment-heart">❤️</span>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <div class="icon-row">
+                        <span class="footer-icon">❤️</span>
+                        <span class="footer-icon">💬</span>
+                        <span class="footer-icon bookmark-icon">🔖</span>
+                    </div>
+                    <p class="likes">Liked by <strong>is_jose_jr</strong> and 306 others</p>
+                    <p class="timestamp-bottom">May 25o</p>
+                    <div class="add-comment-section">
+                        <img src="logo.jpeg" class="comment-input-avatar">
+                        <input type="text" placeholder="Add a comment..." class="comment-input">
+                        <button class="publish-btn">Post</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
